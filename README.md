@@ -24,10 +24,10 @@ You can also find my account on competitive programming platforms by searching f
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-2. 💪 Opened PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-3. ℹ️ Assigned PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-4. ❌ Closed PR [#222](https://github.com/Floating-Ocean/OBot-ACM/pull/222) in [Floating-Ocean/OBot-ACM](https://github.com/Floating-Ocean/OBot-ACM)
+1. 🎉 Merged PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+2. ℹ️ Labeled PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+3. 💪 Opened PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+4. ℹ️ Assigned PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
 5. 🎉 Merged PR [#82](https://github.com/qwedc001/Peeper-Board-Generator/pull/82) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
 <!--END_SECTION:activity-->
 
