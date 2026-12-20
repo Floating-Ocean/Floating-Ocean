@@ -24,11 +24,11 @@ You can also find my account on competitive programming platforms by searching f
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
-2. 🗣 Commented on [#5](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/issues/5#issuecomment-7730868199) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
-3. ❗ Opened issue [#5](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/issues/5) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
-4. 🎉 Merged PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-5. ℹ️ Labeled PR [#83](https://github.com/qwedc001/Peeper-Board-Generator/pull/83) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+1. 🗣 Commented on [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6#issuecomment-7884688777) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+2. 🎉 Merged PR [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+3. 💪 Opened PR [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+4. 🗣 Commented on [#5](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/issues/5#issuecomment-7730868199) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+5. ❗ Opened issue [#5](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/issues/5) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
 <!--END_SECTION:activity-->
 
 <picture>
