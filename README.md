@@ -24,11 +24,11 @@ You can also find my account on competitive programming platforms by searching f
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6#issuecomment-7884688777) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
-2. 🎉 Merged PR [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
-3. 💪 Opened PR [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
-4. 🗣 Commented on [#5](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/issues/5#issuecomment-7730868199) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
-5. ❗ Opened issue [#5](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/issues/5) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+1. ℹ️ Labeled PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
+2. ℹ️ Assigned PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
+3. 🗣 Commented on [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6#issuecomment-7884688777) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+4. 🎉 Merged PR [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+5. 💪 Opened PR [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
 <!--END_SECTION:activity-->
 
 <picture>
