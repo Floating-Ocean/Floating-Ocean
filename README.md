@@ -24,11 +24,11 @@ You can also find my account on competitive programming platforms by searching f
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.0.12](https://github.com/Floating-Ocean/Easy-Pixie/releases/tag/v0.0.12) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-2. 🚀 Published release [v0.0.11](https://github.com/Floating-Ocean/Easy-Pixie/releases/tag/v0.0.11) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-3. ℹ️ Labeled PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-4. ℹ️ Assigned PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-5. 🗣 Commented on [#6](https://github.com/REDDRAGON-HL/Rhythm-Analyzer/pull/6#issuecomment-7884688777) in [REDDRAGON-HL/Rhythm-Analyzer](https://github.com/REDDRAGON-HL/Rhythm-Analyzer)
+1. 🚀 Published release [v0.0.13](https://github.com/Floating-Ocean/Easy-Pixie/releases/tag/v0.0.13) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
+2. 🎉 Merged PR [#2](https://github.com/Floating-Ocean/na1co-sans/pull/2) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
+3. 💪 Opened PR [#2](https://github.com/Floating-Ocean/na1co-sans/pull/2) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
+4. ℹ️ Assigned PR [#2](https://github.com/Floating-Ocean/na1co-sans/pull/2) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
+5. ℹ️ Labeled PR [#2](https://github.com/Floating-Ocean/na1co-sans/pull/2) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
 <!--END_SECTION:activity-->
 
 <picture>
