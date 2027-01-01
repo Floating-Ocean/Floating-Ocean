@@ -24,11 +24,11 @@ You can also find my account on competitive programming platforms by searching f
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#92](https://github.com/qwedc001/Peeper-Board-Generator/issues/92) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-2. 🚀 Published release [v0.0.13](https://github.com/Floating-Ocean/Easy-Pixie/releases/tag/v0.0.13) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-3. 🎉 Merged PR [#2](https://github.com/Floating-Ocean/na1co-sans/pull/2) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
-4. 💪 Opened PR [#2](https://github.com/Floating-Ocean/na1co-sans/pull/2) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
-5. ℹ️ Assigned PR [#2](https://github.com/Floating-Ocean/na1co-sans/pull/2) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
+1. 🎉 Merged PR [#98](https://github.com/qwedc001/Peeper-Board-Generator/pull/98) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+2. ℹ️ Labeled PR [#98](https://github.com/qwedc001/Peeper-Board-Generator/pull/98) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+3. ℹ️ Labeled PR [#98](https://github.com/qwedc001/Peeper-Board-Generator/pull/98) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+4. 💪 Opened PR [#98](https://github.com/qwedc001/Peeper-Board-Generator/pull/98) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+5. ℹ️ Assigned PR [#98](https://github.com/qwedc001/Peeper-Board-Generator/pull/98) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
 <!--END_SECTION:activity-->
 
 <picture>
